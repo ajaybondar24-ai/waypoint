@@ -1,0 +1,404 @@
+<svg id="hudSvg" viewBox="0 0 1920 880" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+
+      <!-- ===================== 1. SCREEN FRAME ===================== -->
+      <g id="screen-frame">
+        <g class="ln sub">
+          <polyline points="16,34 32,18 378,18" />
+          <polyline points="612,18 750,18 768,36 900,36" />
+          <polyline points="1020,36 1152,36 1170,18 1308,18" />
+          <polyline points="1542,18 1888,18 1904,34" />
+
+          <polyline points="16,846 32,862 378,862" />
+          <polyline points="612,862 750,862 768,844 900,844" />
+          <polyline points="1020,844 1152,844 1170,862 1308,862" />
+          <polyline points="1542,862 1888,862 1904,846" />
+        </g>
+        <!-- center notches -->
+        <g class="ln">
+          <polyline points="900,36 912,24 1008,24 1020,36" />
+          <line x1="924" y1="30" x2="996" y2="30" class="sub" />
+          <polyline points="900,844 912,856 1008,856 1020,844" />
+        </g>
+        <g class="solid">
+          <polygon points="935,852 941,852 944,847 938,847" />
+          <polygon points="949,852 955,852 958,847 952,847" />
+          <polygon points="963,852 969,852 972,847 966,847" />
+          <polygon points="977,852 983,852 986,847 980,847" />
+        </g>
+      </g>
+
+      <!-- ===================== 2. LAP TIMER ===================== -->
+      <g id="timer-panel">
+        <polygon class="shape" points="154,48 432,48 456,74 456,184 432,210 132,210 112,188 128,74" />
+        <polyline class="ln faint" points="118,95 129,56 168,56" />
+        <polyline class="ln faint" points="424,218 148,218 134,204" />
+
+        <g transform="translate(194, 83)" class="ln" style="stroke-width:1.9">
+          <circle cx="0" cy="4" r="12" />
+          <line x1="-4" y1="-12" x2="4" y2="-12" />
+          <line x1="0" y1="-12" x2="0" y2="-8" />
+          <line x1="9" y1="-6" x2="12" y2="-9" />
+          <polyline points="0,-2 0,4 5,7" stroke-linecap="round" />
+        </g>
+
+        <text id="current-time" x="348" y="96" text-anchor="middle" class="v" font-size="31">01:35.969</text>
+
+        <line x1="140" y1="116" x2="440" y2="116" class="ln sub" />
+        <line x1="136" y1="164" x2="440" y2="164" class="ln sub" />
+
+        <text x="172" y="149" class="l" font-size="20">BEST</text>
+        <text id="best-time" x="415" y="149" text-anchor="end" class="l" font-size="21">--:--.---</text>
+        <text x="172" y="195" class="l" font-size="20">LAST</text>
+        <text id="last-time" x="415" y="195" text-anchor="end" class="l" font-size="21">--:--.---</text>
+      </g>
+
+      <!-- ===================== 3. POSITION / LAP ===================== -->
+      <g id="position-lap-panel">
+        <polygon class="shape" points="736,76 1138,76 1110,162 708,162" />
+        <polyline class="ln" points="694,148 722,66 806,66" />
+        <polyline class="ln" points="1152,90 1124,172 886,172" />
+        <polyline class="ln faint" points="722,140 718,154 732,154" />
+        <polyline class="ln faint" points="1114,84 1126,84 1121,98" />
+
+        <text x="830" y="108" text-anchor="middle" class="l" font-size="18">POSITION</text>
+        <text id="pos-value" x="824" y="146" text-anchor="middle" class="v" font-size="34">1/8</text>
+
+        <line x1="946" y1="86" x2="926" y2="152" class="ln sub" />
+
+        <text x="1031" y="108" text-anchor="middle" class="l" font-size="18">LAP</text>
+        <text id="lap-value" x="1025" y="146" text-anchor="middle" class="v" font-size="34">1/3</text>
+      </g>
+
+      <!-- ===================== 4. TOP-RIGHT BUTTONS ===================== -->
+      <g id="top-right-buttons">
+        <g id="btn-fullscreen" class="interactive" transform="translate(1635, 102)">
+          <g class="ln faint">
+            <polyline points="-44,-20 -44,-27 -34,-42 -26,-42" />
+            <polyline points="44,20 44,27 34,42 26,42" />
+          </g>
+          <g class="btn-mech">
+            <polygon class="shape" points="-28,-38 28,-38 40,-24 40,24 28,38 -28,38 -40,24 -40,-24" />
+            <g id="icon-fs-enter" class="ln" style="stroke-width:2.4">
+              <polyline class="fs-tl" points="-14,-5 -14,-14 -5,-14" />
+              <polyline class="fs-tr" points="5,-14 14,-14 14,-5" />
+              <polyline class="fs-br" points="14,5 14,14 5,14" />
+              <polyline class="fs-bl" points="-5,14 -14,14 -14,5" />
+            </g>
+            <g id="icon-fs-exit" class="ln" style="stroke-width:2.4; display:none">
+              <polyline class="fs-tl" points="-14,-5 -5,-5 -5,-14" />
+              <polyline class="fs-tr" points="5,-14 5,-5 14,-5" />
+              <polyline class="fs-br" points="14,5 5,5 5,14" />
+              <polyline class="fs-bl" points="-5,14 -5,5 -14,5" />
+            </g>
+          </g>
+        </g>
+
+        <g id="btn-reset" class="interactive" transform="translate(1736, 102)">
+          <g class="ln faint">
+            <polyline points="-44,-20 -44,-27 -34,-42 -26,-42" />
+            <polyline points="44,20 44,27 34,42 26,42" />
+          </g>
+          <g class="btn-mech">
+            <polygon class="shape" points="-28,-38 28,-38 40,-24 40,24 28,38 -28,38 -40,24 -40,-24" />
+            <g id="reset-rotor" class="reset-rotor">
+              <path class="ln" style="stroke-width:2.4" stroke-linecap="round" d="M 3,-14 A 15,15 0 1,1 -11,-8" />
+              <polygon class="solid" points="-2,-19 8,-14 -1,-8" />
+            </g>
+          </g>
+        </g>
+
+        <g id="btn-pause" class="interactive" transform="translate(1837, 102)">
+          <g class="ln faint">
+            <polyline points="-44,-20 -44,-27 -34,-42 -26,-42" />
+            <polyline points="44,20 44,27 34,42 26,42" />
+          </g>
+          <g class="btn-mech">
+            <polygon class="shape" points="-28,-38 28,-38 40,-24 40,24 28,38 -28,38 -40,24 -40,-24" />
+            <rect class="solid pause-bar-l" x="-9" y="-13" width="5" height="26" rx="1" />
+            <rect class="solid pause-bar-r" x="4" y="-13" width="5" height="26" rx="1" />
+          </g>
+        </g>
+      </g>
+
+      <!-- ===================== 5. RADAR MINIMAP (empty frame, maps are not ready yet) ===================== -->
+      <g id="minimap-widget">
+        <defs>
+          <clipPath id="radarClip"><circle cx="394" cy="390" r="103" /></clipPath>
+        </defs>
+
+        <g class="ln sub" style="stroke:var(--ink)">
+          <polyline points="274,322 274,296 302,272" />
+          <polyline points="486,272 514,296 514,322" />
+          <polyline points="274,458 274,484 302,508" />
+          <polyline points="486,508 514,484 514,458" />
+        </g>
+
+        <circle cx="394" cy="390" r="116" fill="rgba(14,14,17,.55)" class="ln" />
+        <circle cx="394" cy="390" r="103" class="ln faint" />
+
+        <g class="ln sub">
+          <line x1="394" y1="274" x2="394" y2="282" />
+          <line x1="394" y1="498" x2="394" y2="506" />
+          <line x1="278" y1="390" x2="286" y2="390" />
+          <line x1="502" y1="390" x2="510" y2="390" />
+        </g>
+
+        <!-- Minimap content goes here. It is drawn inside the radar circle (centre 394,390, radius 103). -->
+        <g id="minimap-content" clip-path="url(#radarClip)"></g>
+      </g>
+
+      <!-- ===================== 6. STEERING SLIDER ===================== -->
+      <g id="steering-widget" class="interactive">
+        <rect x="180" y="550" width="520" height="192" fill="transparent" />
+        <g id="steer-body">
+        <defs>
+          <clipPath id="steerHousingClip">
+            <polygon points="234,574 291,574 301,584 579,584 589,574 646,574 672,617 672,675 646,718 589,718 579,708 301,708 291,718 234,718 208,675 208,617" />
+          </clipPath>
+        </defs>
+
+        <polygon class="shape" points="232,572 292,572 302,582 578,582 588,572 648,572 674,616 674,676 648,720 588,720 578,710 302,710 292,720 232,720 206,676 206,616" />
+
+        <g class="ln sub">
+          <polyline points="284,580 237,580 214,619 214,673 237,712 284,712" />
+          <polyline points="596,580 643,580 666,619 666,673 643,712 596,712" />
+        </g>
+
+        <g class="ln faint">
+          <line x1="205" y1="607" x2="224" y2="575" />
+          <line x1="205" y1="685" x2="224" y2="717" />
+          <line x1="675" y1="607" x2="656" y2="575" />
+          <line x1="675" y1="685" x2="656" y2="717" />
+          <line x1="242" y1="567" x2="278" y2="567" />
+          <line x1="602" y1="567" x2="638" y2="567" />
+          <line x1="242" y1="725" x2="278" y2="725" />
+          <line x1="602" y1="725" x2="638" y2="725" />
+        </g>
+
+        <g class="solid">
+          <polygon points="402,568 409,568 413,562 406,562" />
+          <polygon points="418,568 425,568 429,562 422,562" />
+          <polygon points="434,568 441,568 445,562 438,562" />
+          <polygon points="450,568 457,568 461,562 454,562" />
+          <polygon points="466,568 473,568 477,562 470,562" />
+          <polygon points="402,730 409,730 413,724 406,724" />
+          <polygon points="418,730 425,730 429,724 422,724" />
+          <polygon points="434,730 441,730 445,724 438,724" />
+          <polygon points="450,730 457,730 461,724 454,724" />
+          <polygon points="466,730 473,730 477,724 470,724" />
+        </g>
+
+        <g clip-path="url(#steerHousingClip)">
+          <g id="steer-rack-top" transform="translate(0, 0)" opacity="0.65">
+            <line x1="296" y1="589" x2="584" y2="589" class="ln faint" />
+            <g id="steer-rack-teeth-top" class="ln faint"></g>
+          </g>
+          <g id="steer-rack-bot" transform="translate(0, 0)" opacity="0.65">
+            <line x1="296" y1="703" x2="584" y2="703" class="ln faint" />
+            <g id="steer-rack-teeth-bot" class="ln faint"></g>
+          </g>
+
+          <line x1="440" y1="582" x2="440" y2="589" class="ln sub" />
+          <line x1="440" y1="703" x2="440" y2="710" class="ln sub" />
+
+          <g opacity="0.38">
+            <g id="steer-gear-l1" transform="translate(268, 628)"></g>
+            <g id="steer-gear-l2" transform="translate(257, 655.2)"></g>
+            <g id="steer-gear-r1" transform="translate(612, 628)"></g>
+            <g id="steer-gear-r2" transform="translate(623, 655.2)"></g>
+          </g>
+        </g>
+
+        <g transform="translate(232, 646)">
+          <g id="steer-chev-l" class="steer-chev-l">
+            <line class="ln faint steer-chev-tick-t" x1="3" y1="-21" x2="9" y2="-21" />
+            <line class="ln faint steer-chev-tick-b" x1="3" y1="21"  x2="9" y2="21" />
+            <polyline class="ln steer-jaw steer-jaw-t" points="7,-26 -5,-26 -15,-13" />
+            <polyline class="ln steer-jaw steer-jaw-b" points="7,26 -5,26 -15,13" />
+            <polyline class="ln sub steer-chev-echo-l" style="stroke-width:1.4" stroke-linecap="round" stroke-linejoin="round" points="7,-14 -4,0 7,14" />
+            <polyline class="ln steer-chev-main" style="stroke-width:2.1" stroke-linecap="round" stroke-linejoin="round" points="6,-18 -7,0 6,18" />
+          </g>
+        </g>
+        <g transform="translate(648, 646)">
+          <g id="steer-chev-r" class="steer-chev-r">
+            <line class="ln faint steer-chev-tick-t" x1="-3" y1="-21" x2="-9" y2="-21" />
+            <line class="ln faint steer-chev-tick-b" x1="-3" y1="21"  x2="-9" y2="21" />
+            <polyline class="ln steer-jaw steer-jaw-t" points="-7,-26 5,-26 15,-13" />
+            <polyline class="ln steer-jaw steer-jaw-b" points="-7,26 5,26 15,13" />
+            <polyline class="ln sub steer-chev-echo-r" style="stroke-width:1.4" stroke-linecap="round" stroke-linejoin="round" points="-7,-14 4,0 -7,14" />
+            <polyline class="ln steer-chev-main" style="stroke-width:2.1" stroke-linecap="round" stroke-linejoin="round" points="-6,-18 7,0 -6,18" />
+          </g>
+        </g>
+
+        <line id="steer-line-left"  x1="290" y1="646" x2="381" y2="646" class="ln" stroke-linecap="round" />
+        <line id="steer-line-right" x1="499" y1="646" x2="590" y2="646" class="ln" stroke-linecap="round" />
+
+        <g id="steer-knob" transform="translate(440, 646)">
+          <g class="steer-knob-shell">
+            <circle r="59" fill="none" class="ln faint" style="opacity:.48" />
+            <circle r="54" fill="#101114" class="ln" style="stroke-width:1.9; filter:drop-shadow(0 0 4px rgba(255,255,255,.45))" />
+            <g class="ln faint">
+              <line x1="0" y1="-54" x2="0" y2="-48" />
+              <line x1="0" y1="48"  x2="0" y2="54" />
+              <line x1="-54" y1="0" x2="-48" y2="0" />
+              <line x1="48"  y1="0" x2="54"  y2="0" />
+            </g>
+            <g opacity="0.28">
+              <g id="steer-knob-gear"></g>
+              <g id="steer-knob-inner">
+                <circle r="19" class="ln faint" stroke-dasharray="4 4" />
+                <line x1="-19" y1="0" x2="-15" y2="0" class="ln sub" />
+                <line x1="15" y1="0" x2="19" y2="0" class="ln sub" />
+              </g>
+              <circle r="5" fill="rgba(14,14,17,.9)" class="ln" style="stroke-width:1.5" />
+              <circle r="1.8" class="solid" />
+            </g>
+          </g>
+        </g>
+        </g>
+      </g>
+
+      <!-- ===================== 7. TACH / SPEED / GEAR ===================== -->
+      <g id="cluster-widget">
+        <path id="rpm-bg-arc" d="M 1396.6,267.9 A 255,255 0 0,1 1763.4,267.9" />
+        <path id="rpm-active-arc" d="" />
+        <g id="rpm-ticks"></g>
+        <line id="rpm-needle" x1="0" y1="0" x2="0" y2="0" />
+
+        <text id="speed-value" x="1538" y="326" text-anchor="middle" class="v" font-size="66" letter-spacing="2"><tspan id="speed-dim">0</tspan><tspan id="speed-main">96</tspan></text>
+        <text x="1538" y="352" text-anchor="middle" class="l" font-size="17">km/h</text>
+
+        <g transform="translate(1674, 322)">
+          <polygon class="shape" points="-22,-28 22,-28 32,-17 32,17 22,28 -22,28 -32,17 -32,-17" />
+          <text id="gear-value" x="0" y="13" text-anchor="middle" class="v" font-size="36">3</text>
+        </g>
+
+        <line x1="1420" y1="374" x2="1740" y2="374" class="ln faint" />
+
+        <g id="assists-row" transform="translate(1580, 404)">
+          <g id="assist-abs" class="interactive assist" transform="translate(-92, 0)">
+            <rect x="-33" y="-22" width="66" height="36" fill="transparent" />
+            <g class="assist-mech">
+              <text x="0" y="0" text-anchor="middle" class="l">ABS</text>
+              <line x1="-13" y1="8" x2="13" y2="8" class="ln faint" />
+              <rect class="assist-pip" x="-4" y="6" width="8" height="4" rx="1" />
+            </g>
+          </g>
+          <line x1="-46" y1="-14" x2="-46" y2="4" class="ln faint" />
+          <g id="assist-tcs" class="interactive assist" transform="translate(0, 0)">
+            <rect x="-33" y="-22" width="66" height="36" fill="transparent" />
+            <g class="assist-mech">
+              <text x="0" y="0" text-anchor="middle" class="l">TCS</text>
+              <line x1="-13" y1="8" x2="13" y2="8" class="ln faint" />
+              <rect class="assist-pip" x="-4" y="6" width="8" height="4" rx="1" />
+            </g>
+          </g>
+          <line x1="46" y1="-14" x2="46" y2="4" class="ln faint" />
+          <g id="assist-stm" class="interactive assist" transform="translate(92, 0)">
+            <rect x="-33" y="-22" width="66" height="36" fill="transparent" />
+            <g class="assist-mech">
+              <text x="0" y="0" text-anchor="middle" class="l">STM</text>
+              <line x1="-13" y1="8" x2="13" y2="8" class="ln faint" />
+              <rect class="assist-pip" x="-4" y="6" width="8" height="4" rx="1" />
+            </g>
+          </g>
+        </g>
+
+        <g id="shifter-bar" transform="translate(1580, 466)">
+          <polygon class="shape" style="fill:var(--fill)" points="-104,-24 104,-24 120,0 104,24 -104,24 -120,0" />
+          <g class="ln faint">
+            <line x1="-74" y1="-24" x2="-74" y2="-19" />
+            <line x1="0"   y1="-24" x2="0"   y2="-19" />
+            <line x1="74"  y1="-24" x2="74"  y2="-19" />
+            <line x1="-74" y1="19"  x2="-74" y2="24" />
+            <line x1="0"   y1="19"  x2="0"   y2="24" />
+            <line x1="74"  y1="19"  x2="74"  y2="24" />
+          </g>
+          <g id="gear-mode-highlight" style="transform: translate(74px, 0); transition: transform .24s cubic-bezier(.3,1.3,.5,1)">
+            <polygon points="-28,-22 28,-22 42,0 28,22 -28,22 -42,0"
+                     fill="rgba(255,255,255,.1)" class="ln" style="stroke-width:1.7; filter:drop-shadow(0 0 4px rgba(255,255,255,.5))" />
+            <rect class="solid shifter-pin-top" x="-6" y="-23" width="12" height="2.4" />
+            <rect class="solid shifter-pin-bot" x="-6" y="20.6" width="12" height="2.4" />
+          </g>
+          <g id="mode-r" class="interactive mode" transform="translate(-74, 0)">
+            <rect x="-34" y="-24" width="68" height="48" fill="transparent" />
+            <g class="mode-mech"><text x="0" y="8" text-anchor="middle" class="v">R</text></g>
+          </g>
+          <g id="mode-n" class="interactive mode" transform="translate(0, 0)">
+            <rect x="-34" y="-24" width="68" height="48" fill="transparent" />
+            <g class="mode-mech"><text x="0" y="8" text-anchor="middle" class="v">N</text></g>
+          </g>
+          <g id="mode-d" class="interactive mode active" transform="translate(74, 0)">
+            <rect x="-34" y="-24" width="68" height="48" fill="transparent" />
+            <g class="mode-mech"><text x="0" y="8" text-anchor="middle" class="v">D</text></g>
+          </g>
+        </g>
+      </g>
+
+      <!-- ===================== 8. PEDALS ===================== -->
+      <g id="pedals-widget">
+        <g id="pedal-handbrake" class="interactive" transform="translate(1456, 756)">
+          <g class="ln faint">
+            <polyline points="-49,-22 -49,-29 -29,-49 -22,-49" />
+            <polyline points="22,-49 29,-49 49,-29 49,-22" />
+            <polyline points="-49,22 -49,29 -29,49 -22,49" />
+            <polyline points="22,49 29,49 49,29 49,22" />
+          </g>
+          <g class="hb-plunger">
+            <polygon class="shape" points="-26,-44 26,-44 44,-26 44,26 26,44 -26,44 -44,26 -44,-26" />
+            <g class="ln" style="stroke-width:1.9" stroke-linecap="round">
+              <circle cx="0" cy="0" r="14" />
+              <circle class="hb-drum ln faint" cx="0" cy="0" r="10.5" stroke-dasharray="3.2 3.4" />
+              <path class="hb-shoe-l" d="M -17,-12 A 21,21 0 0,0 -17,12" />
+              <path class="hb-shoe-r" d="M 17,-12 A 21,21 0 0,1 17,12" />
+            </g>
+            <g class="hb-pin">
+              <rect class="solid" x="-1.5" y="-8" width="3" height="10" rx="1" />
+              <circle class="solid" cx="0" cy="6" r="1.8" />
+            </g>
+          </g>
+        </g>
+
+        <g id="pedal-brake" class="interactive" transform="translate(1598, 728)">
+          <polyline class="ln faint" points="-66,34 -66,-56 -44,-82 42,-82" />
+          <g class="ln faint">
+            <line x1="-66" y1="-26" x2="-60" y2="-26" />
+            <line x1="-66" y1="-6"  x2="-60" y2="-6" />
+            <line x1="-66" y1="14"  x2="-60" y2="14" />
+          </g>
+          <rect class="solid brake-piston" x="-69" y="-32" width="5" height="16" rx="1" />
+          <g class="brake-plate">
+            <polygon class="shape" points="-38,-72 52,-72 52,58 32,82 -58,82 -58,-48" />
+            <line class="ln sub brake-clamp-l" x1="-46" y1="-20" x2="-46" y2="24" />
+            <line class="ln sub brake-clamp-r" x1="40"  y1="-20" x2="40"  y2="24" />
+            <g class="ln" style="stroke-width:3.4" stroke-linecap="square">
+              <polyline class="brake-chev-1" points="-22,-18 -3,0 16,-18" />
+              <polyline class="brake-chev-2" points="-22,6 -3,24 16,6" />
+            </g>
+          </g>
+        </g>
+
+        <g id="pedal-gas" class="interactive" transform="translate(1766, 672)">
+          <polyline class="ln faint" points="-66,86 -66,-110 -44,-138 42,-138" />
+          <g class="ln faint">
+            <line x1="-66" y1="-58" x2="-60" y2="-58" />
+            <line x1="-66" y1="-28" x2="-60" y2="-28" />
+            <line x1="-66" y1="2"   x2="-60" y2="2" />
+            <line x1="-66" y1="32"  x2="-60" y2="32" />
+          </g>
+          <rect class="solid gas-piston" x="-69" y="-64" width="5" height="22" rx="1" />
+          <g class="gas-plate">
+            <polygon class="shape" points="-38,-128 52,-128 52,114 32,138 -58,138 -58,-104" />
+            <line x1="-38" y1="96" x2="32" y2="96" class="ln faint" />
+            <g transform="translate(-3, 96)">
+              <rect class="solid gas-bar" x="-26" y="-5" width="52" height="5" />
+            </g>
+            <g class="ln" style="stroke-width:3.4" stroke-linecap="square">
+              <polyline class="gas-chev-1" points="-22,-24 -3,-42 16,-24" />
+              <polyline class="gas-chev-2" points="-22,2 -3,-16 16,2" />
+              <polyline class="gas-chev-3" points="-22,28 -3,10 16,28" />
+            </g>
+          </g>
+        </g>
+      </g>
+    <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNzgyZjk0OC05NGFiLTRkM2YtOWJiYS0zMzQ5NWU2NWY0ZGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCWxJW2kFYJ8IkR4sZuWN8kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyOTYxNzJmZi1lOTU4LTQ2ZDktODZjMC03ODE4ZjQ0YmU5NTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2ey+kMsySbA/w6kZdAKW3AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgguMzaXZTASc5IdDAqVCPy4OQUUxlhZoAYSy0nMd2e9KWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIuOuQkJo1sNPwKywn3iOX0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIH45X0Pey+Dr8WeahGLuHwWHVqkFsCEdmMnSbQSKtBz3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVKRZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE3ODJmOTQ4LTk0YWItNGQzZi05YmJhLTMzNDk1ZTY1ZjRkZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMxNmZiNDg2LTFjYjMtNGFkOC1iY2ViLWQ0ODZhZDU0MDI1NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC4zNpdlMBJzkh0MCpUI/Lg5BRTGWFmgBhLLScx3Z70paJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggl/QF7aW7YRRatXWpoTJGEtaFt5sb2H4CVQwOnlDJMNOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg0zAXrJWppE/hYozM1j677UD/hJoWOaUTu65hNaJiFDl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPnjTxu5Nip6LHmZdKvyQP6dQNk8YGcsIr9cyTrs1NyAovqDEFPK2jmtKmp4GKUgUt7VGfoPGjtu1nyggW9mOl4=</c2pa:manifest></metadata></svg>
